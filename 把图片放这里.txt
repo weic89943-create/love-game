@@ -1,0 +1,9 @@
+请把以下 6 张图片放到这个文件夹里（文件名严格一致）：
+1. girl.jpg        -> 女生头像
+2. boy.jpg         -> 男生头像
+3. bg_dorm.jpg     -> 第1幕 宿舍走廊背景图
+4. bg_cafe.jpg     -> 第2幕 奶茶店背景图
+5. bg_roof.jpg     -> 第3幕 天台晚霞背景图
+6. bg_firework.jpg -> 终章 烟花星空背景图
+
+放好后记得把 index.html 里的 const USE_LOCAL_IMAGES = false; 改成 true！
